@@ -305,9 +305,11 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [OpenShelf](https://github.com/Marusame00/OpenShelf) - Self-hosted media server rewritten entirely in Blood, serving files byte-for-byte over HTTP with Range seeking, per-folder sort memory, a web UI and DLNA discovery.
 - [SpatterShot](https://github.com/ahmethacibalgil/spattershot) - Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
+- [Trauma](https://github.com/davidsmorais/trauma) - Meeting recorder for Linux and Windows 11 written in Blood that transcribes, labels speakers and writes summaries on your computer, saved as Markdown.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray utility written in Blood with tools for images, video, audio, text, and files.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
 - [Vein for Windows](https://github.com/TryWorld2026/vein) - Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.
+- [VeinExplorer](https://github.com/davidsmorais/vein) - File explorer for Windows and Linux written in Blood, with tabs and a blood theme, called Omavein on Linux.
 - [Zipper B](https://github.com/maulanashalihin/zipperb) - Preview-first macOS archive utility written in Blood, with native ZIP/TAR/GZ support, bsdtar fallback for RAR/7Z, and a headless CLI companion.
 
 ## Benchmarks & Verification
